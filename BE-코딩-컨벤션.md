@@ -6,7 +6,7 @@
 
 - 어노테이션은 길이가 짧은순으로, 길이가 같으면 중요도가 높은 순으로,
 
-### 도메인 객체
+## 도메인 객체
 
 - 도메인의 기본생성자의 접근지시자는 `Protected`로 사용하기
 - `Builder`는 생성자레벨에서 사용하기
@@ -40,7 +40,7 @@ public class Member {
 }
 ```
 
-### 컨트롤러
+## 컨트롤러
 
 - `ResponseEntity`사용시 빌더형식으로 사용하자
 
@@ -57,7 +57,7 @@ public ResponseEntity<DetailQuestionResponse> get(@PathVariable Long id) {
 - `DTO` 변환시 빌더패턴으로
 - `DTO` 생성시 요청 일때 **request, 응답일때 **response
 
-### 서비스
+## 서비스
 
 - `DTO` → `Entity` 변환은 서비스 계층에서 하기
 - `Method` 는 CRUD 순서로
@@ -65,7 +65,7 @@ public ResponseEntity<DetailQuestionResponse> get(@PathVariable Long id) {
     - 도메인 관련 기능을 세분화하여 Service를 만든다(ex. OrderRegisterService, OrderStatusService .....)
 - 조회만 한다면 `@Transaction(readOnly = true)`  꼭 붙이기
 
-### 예외
+## 예외
 
 - 예외 이름은 Exception으로 끝내기
 

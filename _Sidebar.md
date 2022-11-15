@@ -1,4 +1,4 @@
-<h1>팀 친구네 다락방📚</h1>
+<h1>팀 📚친구네 다락방</h1>
 <h1>📌 Rules</h1>
  <ul>
   <li><a href="팀-규칙" target='_blank'>팀 규칙</a></li>

@@ -11,6 +11,7 @@
   <li><a href="스프린트1">SPRINT 1</a></li>
   <li><a href="스프린트2">SPRINT 2</a></li>
   <li><a href="스프린트3">SPRINT 3</a></li>
+  <li><a href="스프린트4">Demo</a></li>
  </ul>
 <h1>Project Specification</h1>
  <ul>

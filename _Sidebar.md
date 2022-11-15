@@ -25,3 +25,11 @@
   <li><a href="FE기술공유" target='_blank'>[FE]기술 공유</a></li>
   <li><a href="BE기술공유" target='_blank'>[BE]기술 공유</a></li>
  </ul>
+<details>
+<summary>여기를 눌러주세요</summary>
+<div markdown="1">       
+
+😎숨겨진 내용😎
+
+</div>
+</details>

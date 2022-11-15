@@ -22,16 +22,16 @@
  </ul>
 <h1>👨‍👩‍👧‍👦 Discussion 👩‍👧‍👦</h1>
 <ul>
-<details>
-<summary>[FE]기술 공유</summary>
-<div markdown="1">       
-<li><a href="FE기술공유" target='_blank'>빈 페이지</a></li>
-</div>
-</details>
-<details>
-<summary>[BE]기술 공유</summary>
-<div markdown="1">       
-<li><a href="BE기술공유" target='_blank'>빈 페이지</a></li>
-</div>
-</details>
+    <details>
+      <summary>[FE]기술 공유</summary>
+      <div markdown="1">       
+        <li><a href="FE기술공유" target='_blank'>빈 페이지</a></li>
+      </div>
+    </details>
+    <details>
+    <summary>[BE]기술 공유</summary>
+      <div markdown="1">       
+        <li><a href="BE기술공유" target='_blank'>빈 페이지</a></li>
+      </div>
+    </details>
 </ul>

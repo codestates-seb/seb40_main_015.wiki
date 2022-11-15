@@ -22,6 +22,6 @@
  </ul>
 <h1>👨‍👩‍👧‍👦 Discussion 👩‍👧‍👦</h1>
  <ul>
-  <li><a href="" target='_blank'>[FE]기술 공유</a></li>
-  <li><a href="" target='_blank'>[BE]기술 공유</a></li>
+  <li><a href="FE기술공유" target='_blank'>[FE]기술 공유</a></li>
+  <li><a href="BE기술공유" target='_blank'>[BE]기술 공유</a></li>
  </ul>

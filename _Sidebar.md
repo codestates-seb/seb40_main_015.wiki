@@ -1,16 +1,16 @@
 <h1>📚친구네 다락방</h1>
 <h1>Rules</h1>
  <ul>
-  <li><a href="" target='_blank'>팀 규칙</a></li>
-  <li><a href="" target='_blank'>깃 컨벤션</a></li>
-  <li><a href="" target='_blank'>[FE] 코딩 컨벤션</a></li>
-  <li><a href="" target='_blank'>[BE] 코딩 컨벤션</a></li>
+  <li><a href="팀-규칙" target='_blank'>팀 규칙</a></li>
+  <li><a href="깃-컨벤션" target='_blank'>깃 컨벤션</a></li>
+  <li><a href="FE-코딩-컨벤션" target='_blank'>[FE] 코딩 컨벤션</a></li>
+  <li><a href="BE-코딩-컨벤션" target='_blank'>[BE] 코딩 컨벤션</a></li>
  </ul>
 <h1>Plan</h1>
   <ul>
-  <li><a href="">SPRINT 1</a></li>
-  <li><a href="">SPRINT 2</a></li>
-  <li><a href="">SPRINT 3</a></li>
+  <li><a href="스프린트1">SPRINT 1</a></li>
+  <li><a href="스프린트2">SPRINT 2</a></li>
+  <li><a href="스프린트3">SPRINT 3</a></li>
  </ul>
 <h1>Project Specification</h1>
  <ul>

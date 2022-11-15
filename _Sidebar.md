@@ -21,15 +21,17 @@
   <li><a href="https://www.figma.com/file/LDBIyFZYFKpWtTs9rW6RX6/%EB%8F%99%EB%84%A4%EB%B6%81" target='_blank'>Figma</a></li>
  </ul>
 <h1>👨‍👩‍👧‍👦 Discussion 👩‍👧‍👦</h1>
- <ul>
-  <li><a href="FE기술공유" target='_blank'>[FE]기술 공유</a></li>
-  <li><a href="BE기술공유" target='_blank'>[BE]기술 공유</a></li>
- </ul>
+<ul>
 <details>
-<summary>여기를 눌러주세요</summary>
+<summary>[FE]기술 공유</summary>
 <div markdown="1">       
-
-😎숨겨진 내용😎
-
+<li><a href="FE기술공유" target='_blank'>빈 페이지</a></li>
 </div>
 </details>
+<details>
+<summary>[BE]기술 공유</summary>
+<div markdown="1">       
+<li><a href="BE기술공유" target='_blank'>빈 페이지</a></li>
+</div>
+</details>
+</ul>

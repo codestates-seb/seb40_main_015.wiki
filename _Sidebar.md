@@ -1,6 +1,7 @@
 <h1>📚친구네 다락방</h1>
 <h1>Rules</h1>
  <ul>
+  <li><a href="" target='_blank'>팀 규칙</a></li>
   <li><a href="" target='_blank'>깃 컨벤션</a></li>
   <li><a href="" target='_blank'>[FE] 코딩 컨벤션</a></li>
   <li><a href="" target='_blank'>[BE] 코딩 컨벤션</a></li>

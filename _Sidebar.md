@@ -25,7 +25,7 @@
     <details>
       <summary>[FE]기술 공유</summary>
       <div markdown="1">       
-        <li><a href="FE기술공유" target='_blank'>빈 페이지</a></li>
+        <li><a href="https://github.com/codestates-seb/seb40_main_015/wiki/%5BFE%5D-React:-exhustive-deps-Eslint-%EA%B7%9C%EC%B9%99-%EC%9D%B4%ED%95%B4%ED%95%98%EA%B8%B0" target='_blank'>React: exhustive-deps Eslint 규칙 이해하기</a></li>
       </div>
     </details>
     <details>

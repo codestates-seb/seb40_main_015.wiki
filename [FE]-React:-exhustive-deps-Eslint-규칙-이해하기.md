@@ -1,7 +1,7 @@
 "react-hooks/exhaustive-deps" 규칙은 효과 후크에 누락된 종속성이 있을 때 경고를 띄운다. 경고를 없애려면 useEffect 내부의 함수 또는 변수 선언을 이동하고 렌더링할 때마다 변경되는 배열 및 개체를 메모화하거나 규칙을 비활성화해야 한다.
 
 ## 🚨 경고가 나타나는 경우의 예
----
+
 ```js
 import React, {useEffect, useState} from 'react';
 
@@ -37,7 +37,7 @@ export default function App() {
 `obj`는 리렌더링 될 때 동일한 키-값 쌍을 가진 객체이지만 매번 메모리의 다른 reference를 가리키므로 동등성 검사에 실패하고 무한 렌더링이 발생한다.
 
 ## 🎯 해결 방법
----
+
 
 ### 1. 주석 추가
 이 때 경고를 피하는 방법중 하나는 한 줄 또는 전체 파일에 대한 eslint 규칙을 비활성화 하는 것이다.

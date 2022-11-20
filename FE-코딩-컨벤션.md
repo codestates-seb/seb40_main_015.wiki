@@ -29,3 +29,20 @@ style
 
 export
 ```
+
+## 5. axios 사용법
+
+- api/index에 기본설정 axios  인스턴스 만들었습니다.  
+- 인스턴스는 두개가 있는데, 먼저 axiosInstance는 base url 설정만 해놓은 말그대로 기본 axios 입니다. 인증/보안과 전혀 관련이 없는 누구나 접근 가능한 페이지에서 사용합니다. 타임아웃 10초는 그냥 넣어봤습니다. 10초 지나면 fetch error가 반환될거고 이는 catch  구문으로 처리하면 됩니다.
+- axiosInstanceAuth는 axiosInstance에 인증 요청 설정(withCredentials)을 추가한 것 입니다. 이를 전역으로 설정하는 것보다 필요한 곳에서만 다루는게 나은 것 같아서 따로 만들었습니다. 로그인/회원가입 페이지에서 사용합니다.
+- 그 외 로그인 인증이 필요한 CRUD API 관련은 hooks/useAPI.ts에서 useAPI 훅을 호출하여 액세스토큰이 삽입된 axios를 출력하여 사용하면됩니다.
+
+-훅으로 만든 이유에 대해서
+1) 액세스 토큰을 redux-persist를 이용하여 접근했기 때문에 useSelect 훅을 이용해야했음. 로컬스토리지에서 바로 꺼내와 써도 되지만 json 파싱을 해줘야함. (훅이 불편하면 나중에 얼마든지 수정 가능)
+2) 모든  api를 미리 만들어 놓기엔 각 response data마다 다 다른 타입 지정이 필요함. -> axios는 어차피 다시 리액트쿼리를 거쳐야 하니까  차라리 쿼리 페이지를 만들어서 타입을 명시한 후 쿼리 보일러플레이트 코드로 만들면 되지 않을까 생각이 듭니다. 
+
+ -상황에 따라 다음과 같이 사용할 수 있다.
+1. 홈 화면인 모든 책 조회 페이지에서는 api/index.ts에서 axiosInstance 를,
+2. 로그인/회원가입 페이지에서는 api/index.ts에서 axiosInstanceAuth 를,
+3. 글 등록과 같은 로그인 인증 정보가 필요한 동작에서는 hooks/useAPI.ts에서 useAPI 훅을 불러다가 컴포넌트 내부에서 호출,
+4. 각 페이지별로 필요한 api를 따로 정리하고 싶으면 api/history.ts 맨 아래에 예시로 써 둔 useHistoryAPI 처럼 만들면 될 것 같습니다.

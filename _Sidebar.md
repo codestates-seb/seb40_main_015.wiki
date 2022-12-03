@@ -6,13 +6,6 @@
   <li><a href="FE-코딩-컨벤션" target='_blank'>[FE] 코딩 컨벤션</a></li>
   <li><a href="BE-코딩-컨벤션" target='_blank'>[BE] 코딩 컨벤션</a></li>
  </ul>
-<h1>🗓 Plan</h1>
-  <ul>
-  <li><a href="스프린트1">SPRINT 1</a></li>
-  <li><a href="스프린트2">SPRINT 2</a></li>
-  <li><a href="스프린트3">SPRINT 3</a></li>
-  <li><a href="스프린트4">Demo 🎊</a></li>
- </ul>
 <h1>📜 Project Specification</h1>
  <ul>
    <li><a href="https://www.notion.so/codestates/a6c492bb425a4ae589e870e21a7db9d6" target='_blank'>팀 노션 페이지</a></li>
